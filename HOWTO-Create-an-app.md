@@ -33,6 +33,7 @@ from memory.ac_data import ACData                                           # On
 from memory.ac_meta import ACMeta                                           # about proper typing signatures.
 from ui.gui.widget import ACApp, ACLabel
 from ui.gui.layout import ACGrid
+from util.format import Format
 
 
 class Time(ACApp):                                                          # Any new app must inherit from ACApp.
