@@ -24,13 +24,12 @@ from ui.gui.ac_widget import ACWidget, ACLabel
 
 # ... Definition of the app ...
 
-def on_click_listener(_id_of_widget):
-    # Any widget is registered in the static member `IDS` of ACWidget
-    ACWidget.IDS[_id_of_widget].text = 'I have been clicked!'
+def on_click_listener(widget: ACWidget, *args):
+    widget.text = 'I have been clicked!'
 
 class AnotherWidget(ACWidget):
-    def another_callback(self, _id_of_widget):
-        self.background_color = ACWidget.IDS[_id_of_widget].background_color
+    def another_callback(self, widget: ACWidget, *args):
+        self.background_color = widget.background_color
 
 another_widget = AnotherWidget(self.app)
 my_widget = ACLabel(self.app, 'text')
